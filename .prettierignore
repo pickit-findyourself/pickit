@@ -1,0 +1,13 @@
+AGENTS.md
+CLAUDE.md
+pnpm-lock.yaml
+pickit-source
+atlassian-backup
+atlassian-result
+tmp
+storybook-static
+.impeccable
+.expo
+apps/api/src/prisma/contract.json
+apps/api/src/prisma/contract.d.ts
+apps/api/migrations

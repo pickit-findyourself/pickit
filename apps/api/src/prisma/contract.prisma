@@ -1,0 +1,11 @@
+// use prisma-8
+
+capabilities {
+  +postgres18
+  +postgresDriver
+}
+
+model Visitor {
+  id        String   @id @onCreate(uuid(4))
+  createdAt DateTime @default(now())
+}

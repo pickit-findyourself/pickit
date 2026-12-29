@@ -1,0 +1,15 @@
+node_modules
+dist
+storybook-static
+storybook.lock
+.env
+.expo
+*.tsbuildinfo
+.DS_Store
+tmp
+.impeccable
+apps/mobile/ios
+apps/mobile/android
+atlassian-backup
+atlassian-result
+pickit-source
